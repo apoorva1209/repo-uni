@@ -1,0 +1,7 @@
+GitLab program3
+
+
+
+
+
+in this pgm i want to add stash for storing temporary
